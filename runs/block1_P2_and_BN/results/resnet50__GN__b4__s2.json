@@ -1,0 +1,16 @@
+{
+  "backbone": "resnet50",
+  "norm": "GN",
+  "batch_size": 4,
+  "seed": 2,
+  "epochs_run": 30,
+  "best_val_f1": 0.4783228126347829,
+  "test_loss": 0.969583645211451,
+  "test_accuracy": 0.6610398379473329,
+  "test_macro_f1": 0.5167551172991575,
+  "test_auroc": 0.8900694750443158,
+  "test_ece": 0.15870044985628873,
+  "train_stab_last10": 0.03837736078758934,
+  "elapsed_sec": 2706.2227284908295,
+  "timestamp": "2026-05-05T04:42:26.912590"
+}

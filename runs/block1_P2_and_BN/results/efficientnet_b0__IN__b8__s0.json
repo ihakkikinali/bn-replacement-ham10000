@@ -1,0 +1,16 @@
+{
+  "backbone": "efficientnet_b0",
+  "norm": "IN",
+  "batch_size": 8,
+  "seed": 0,
+  "epochs_run": 15,
+  "best_val_f1": 0.3613371624035553,
+  "test_loss": 0.9421090097704262,
+  "test_accuracy": 0.6650911546252533,
+  "test_macro_f1": 0.38175558816808686,
+  "test_auroc": 0.8448830473654828,
+  "test_ece": 0.05169951758780727,
+  "train_stab_last10": 0.15550557010909632,
+  "elapsed_sec": 1019.045343875885,
+  "timestamp": "2026-05-06T15:55:09.862996"
+}
